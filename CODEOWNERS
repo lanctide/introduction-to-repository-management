@@ -1,0 +1,7 @@
+# This file tells GitHub who is responsible for certain files in the repository.
+# When a pull request changes these files, the listed owner is automatically requested for review.
+
+/src/app.py @lanctide
+/src/backend/database.py @lanctide
+/src/backend/routers/auth.py @lanctide
+/src/static/ @lanctide
